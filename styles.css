@@ -1,0 +1,18 @@
+* {
+  text-align: center;
+}
+
+#imageC {
+  width: 400px;
+  height: 400px;
+  border: 1px solid #111111;
+}
+
+h1,
+body {
+  font-family: "Inter", sans-serif;
+}
+
+#uploadI {
+  font-size: 20px;
+}
